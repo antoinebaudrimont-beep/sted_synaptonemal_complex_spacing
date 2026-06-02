@@ -1,0 +1,7 @@
+test	p_value
+Permutation: mean(MUT)-mean(WT)	4.99975001249937e-05
+Wilcoxon rank-sum (MUT vs WT)	7.55664722653633e-10
+Permutation: compressed_fraction(MUT)-compressed_fraction(WT)	4.99975001249937e-05
+BLOCK-LABEL perm: n_domains(MUT)-n_domains(WT) [block_size=5]	0.0183490825458727
+BLOCK-LABEL perm: mean_domain_size_nm(MUT)-mean_domain_size_nm(WT) [block_size=5]	0.381680915954202
+BLOCK-LABEL perm: max_domain_size_nm(MUT)-max_domain_size_nm(WT) [block_size=5]	0.0868956552172391
